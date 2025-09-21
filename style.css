@@ -1,0 +1,172 @@
+/* === ESTILO GERAL === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+h1, h2, h3 {
+  margin: 0 0 15px;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 20px;
+  line-height: 1.5;
+  color: #555;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === HERO === */
+.hero {
+  width: 100%;
+  background: url('foto.png.png') center center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 20px auto 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* Botão principal */
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+/* === SECTION MATERIAIS === */
+.materiais {
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+}
+
+.materiais h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #007bff;
+}
+
+.materiais-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.materiais .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.materiais .item:hover {
+  transform: translateY(-5px);
+}
+
+.materiais .item img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* === FORMULÁRIO === */
+.form-section {
+  padding: 60px 45px;
+  background: #fff;
+  max-width: 600px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* === SECTION GRADUAÇÕES === */
+.graduacoes {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f0f4ff;
+}
+
+.graduacoes h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.graduacoes p {
+  margin-bottom: 30px;
+  color: #444;
+  font-size: 1rem;
+}
